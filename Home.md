@@ -1,3 +1,5 @@
+## AI Provider Anthropic
+
 Connect Claude to Backdrop features that draft, summarize, or analyze content. Compatible Claude models can also interpret images and call tools.
 
 ## Set up Backdrop
